@@ -1,0 +1,15 @@
+﻿@{
+    // 1. Usa o Layout Mestre com a Sidebar
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+    // 2. Define o título que aparece no topo da página e na aba do navegador
+    ViewBag.Title = "Administração";
+
+    // 3. Garante que o menu do Administrador seja exibido (essencial para o _Layout.cshtml)
+    ViewBag.Perfil = "Administrador";
+}
+
+<div class="card p-4">
+    <h3>Gestão de Usuários e Configurações</h3>
+    <p>Aqui você poderá gerenciar usuários, perfis e configurações globais do sistema de tickets.</p>
+</div>

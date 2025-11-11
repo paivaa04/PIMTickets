@@ -1,0 +1,15 @@
+﻿@{
+    // 1. Usa o Layout Mestre com a Sidebar
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+    // 2. Define o título que aparece no cabeçalho da página (item "Dashboard" na imagem)
+    ViewBag.Title = "Todos os Tickets";
+
+    // 3. Garante que o menu do Administrador seja exibido e o item correto fique ativo (essencial para o _Layout.cshtml)
+    ViewBag.Perfil = "Administrador";
+}
+
+<div class="card p-4">
+    <h3>Lista Completa de Chamados</h3>
+    <p>Tabela com todos os tickets abertos, em andamento e fechados no sistema.</p>
+</div>

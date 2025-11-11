@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1287729955",
+    "project_id": "chamadoticket",
+    "storage_bucket": "chamadoticket.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1287729955:android:b4942a0990828174739296",
+        "android_client_info": {
+          "package_name": "com.PIM_Tickets"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1287729955-ho7d11gg9f1q85ffggk5au0m40lreaks.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDth5EM0zmhDgfK1p3aIcW1M3qrOWy1jzI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1287729955-ho7d11gg9f1q85ffggk5au0m40lreaks.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
